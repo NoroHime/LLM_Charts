@@ -1,8 +1,8 @@
 {
   "source": "https://artificialanalysis.ai/leaderboards/models",
   "fetchedAt": "2026-11-28T20:22:26.846Z",
-  "generatedAt": "2026-11-28T20:22:26.879Z",
-  "fromCache": false,
+  "generatedAt": "2026-11-29T07:43:51.206Z",
+  "fromCache": true,
   "totalModelsOnSite": 292,
   "plottedModels": 112,
   "metrics": {
