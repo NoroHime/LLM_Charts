@@ -1,10 +1,10 @@
 {
   "source": "https://artificialanalysis.ai/leaderboards/models",
-  "fetchedAt": "2026-12-18T13:04:36.244Z",
-  "generatedAt": "2026-12-18T22:13:22.083Z",
-  "fromCache": true,
-  "totalModelsOnSite": 304,
-  "plottedModels": 121,
+  "fetchedAt": "2026-12-19T05:29:32.127Z",
+  "generatedAt": "2026-12-19T05:29:32.141Z",
+  "fromCache": false,
+  "totalModelsOnSite": 309,
+  "plottedModels": 92,
   "metrics": {
     "x": "intelligenceIndexCostPerTask（每任务成本，USD）",
     "y": "intelligenceIndex（AA 智能指数）"
