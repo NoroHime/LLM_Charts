@@ -1,0 +1,5 @@
+commit: f49db5834e4a38ca103ed0fcc452cfbc37fee9a7
+ref: main
+event: schedule
+built_at: 2026-12-26T13:30:17Z
+run: https://github.com/NoroHime/LLM_Charts/actions/runs/51954578295
